@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黃亞芬 | 履歷式人生檔案 (完整詳細版)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #8e9775;
+            --bg: #f4f7f6;
+            --white: #ffffff;
+            --text-dark: #34495e;
+            --text-light: #7f8c8d;
+            --border: #dee2e6;
+            --header-font: 'Noto Serif TC', serif;
+            --body-font: 'Noto Sans TC', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-dark);
+            font-family: var(--body-font);
+            line-height: 1.6;
+            padding: 50px 20px;
+        }
+
+        .resume-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--white);
+            box-shadow: 0 0 40px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            min-height: 1200px;
+        }
+
+        /* Sidebar Styles */
+        .sidebar {
+            background-color: #3e4a3d;
+            color: #ecf0f1;
+            padding: 40px 30px;
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-name {
+            font-family: var(--header-font);
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            letter-spacing: 3px;
+        }
+
+        .profile-tagline {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-weight: 300;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 10px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 35px;
+        }
+
+        .sidebar-title {
+            font-family: var(--header-font);
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: var(--accent);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 5px;
+        }
+
+        .contact-info p {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .skill-item {
+            margin-bottom: 12px;
+        }
+
+        .skill-name {
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .skill-bar {
+            height: 4px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .skill-progress {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .language-item {
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Main Content Styles */
+        .main-content {
+            padding: 50px 40px;
+        }
+
+        .summary-box {
+            background: #fdfaf6;
+            padding: 25px;
+            border-left: 4px solid var(--accent);
+            margin-bottom: 40px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .content-section {
+            margin-bottom: 45px;
+        }
+
+        .section-header {
+            font-family: var(--header-font);
+            font-size: 1.6rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-header::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+            margin-left: 20px;
+        }
+
+        /* Timeline Styles */
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            bottom: 5px;
+            width: 2px;
+            background: var(--border);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -34px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid var(--white);
+        }
+
+        .timeline-date {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+
+        .timeline-event {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .timeline-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Grid for Competencies */
+        .competency-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .comp-card {
+            padding: 15px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+        }
+
+        .comp-title {
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .comp-desc {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .philosophy-quote {
+            text-align: center;
+            font-family: var(--header-font);
+            font-size: 1.4rem;
+            color: var(--accent);
+            margin: 40px 0;
+            padding: 20px;
+            border-top: 1px dashed var(--border);
+            border-bottom: 1px dashed var(--border);
+        }
+
+        @media (max-width: 850px) {
+            .resume-container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                padding: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="profile-header">
+                <h1 class="profile-name">黃亞芬</h1>
+                <p class="profile-tagline">1959年生於嘉義 · 家庭守護者</p>
+                <a href="intro.html" style="color: var(--accent); font-size: 0.8rem; text-decoration: none; margin-top: 10px; display: inline-block;">← 返回個人簡介首頁</a>
+            </div>
+
+            <div class="sidebar-section">
+                <h2 class="sidebar-title">基本資訊</h2>
+                <div class="contact-info">
+                    <p>居住地：嘉義市西區</p>
+                    <p>年齡：67 歲</p>
+                    <p>國籍：台灣</p>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h2 class="sidebar-title">核心技能</h2>
+                <div class="skill-item">
+                    <span class="skill-name">家庭管理與策劃</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 100%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">傳統台式料理</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">跨世代溝通</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">園藝與環境美化</span>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h2 class="sidebar-title">語言能力</h2>
+                <div class="language-item">
+                    <span>台語 (閩南語)</span>
+                    <span>母語</span>
+                </div>
+                <div class="language-item">
+                    <span>國語 (Mandarin)</span>
+                    <span>精通</span>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h2 class="sidebar-title">核心價值觀</h2>
+                <p style="font-size: 0.9rem; line-height: 2;">
+                    • 勤儉持家<br>
+                    • 家庭和睦<br>
+                    • 責任感<br>
+                    • 誠信與禮節
+                </p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="summary-box">
+                一位溫和、堅韌且具備傳統美德的家庭守護者。專注於家庭管理與跨世代的情感聯繫，以「家庭和睦」為核心人生使命，擅長園藝與傳統料理，在鄰里間以熱心與和善著稱。
+            </div>
+
+            <section class="content-section">
+                <h2 class="section-header">人生里程碑</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">1959 - 1970s</div>
+                        <div class="timeline-event">成長與啟蒙</div>
+                        <div class="timeline-desc">於嘉義在地學校完成學業，深受傳統倫理教育影響，奠定勤儉持家的核心價值。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1980s</div>
+                        <div class="timeline-event">建立家庭</div>
+                        <div class="timeline-desc">與丈夫共組家庭，正式開啟家庭管理者的職業生涯，全力支持家庭運作。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1990s - 2010s</div>
+                        <div class="timeline-event">傳承與培育</div>
+                        <div class="timeline-desc">專注於子代的培育，見證兒子在台北外商企業安家立業，並在此期間擔任家庭的重要經濟與情感支柱。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020</div>
+                        <div class="timeline-event">重大轉折</div>
+                        <div class="timeline-desc">面臨喪偶之痛，以堅韌態度重新調整生活重心，強化與孫輩及社區的連結。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2020 - 至今</div>
+                        <div class="timeline-event">樂齡新篇章</div>
+                        <div class="timeline-desc">專注於養生與園藝，往返於嘉義與台北之間，享受三代同堂的樂趣，並積極參與社區互助。</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-header">生命職能詳述</h2>
+                <div class="competency-grid">
+                    <div class="comp-card">
+                        <span class="comp-title">家庭管理與決策</span>
+                        <p class="comp-desc">具備數十年的家庭營運經驗，擅長財務規劃、日常運籌與資源分配。</p>
+                    </div>
+                    <div class="comp-card">
+                        <span class="comp-title">傳統台灣料理</span>
+                        <p class="comp-desc">精通嘉義在地風味，注重食材原味與營養均衡，以美食連結家人情感。</p>
+                    </div>
+                    <div class="comp-card">
+                        <span class="comp-title">跨世代溝通</span>
+                        <p class="comp-desc">能與年輕世代與幼兒保持良好且溫暖的關係，擔任家庭中的潤滑劑。</p>
+                    </div>
+                    <div class="comp-card">
+                        <span class="comp-title">健康與社交管理</span>
+                        <p class="comp-desc">注重預防醫學，活躍於嘉義西區鄰里，與鄰里維持深厚的互助關係。</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="philosophy-quote">
+                「珍惜當下，堅韌前行，以愛守護家庭。」
+            </div>
+
+            <section class="content-section">
+                <h2 class="section-header">家族關係網絡</h2>
+                <div style="font-size: 0.95rem;">
+                    <p><strong>丈夫：</strong> 已故 (2020) - 奠定家庭深厚情感基礎的核心夥伴。</p>
+                    <p style="margin-top: 10px;"><strong>兒子：</strong> 定居台北，任職於外商企劃部。與黃女士關係親近，是其重要的支持力量。</p>
+                    <p style="margin-top: 10px;"><strong>孫女：</strong> 黃女士的情感寄託，跨世代陪伴的主要對象。</p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

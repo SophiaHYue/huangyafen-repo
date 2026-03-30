@@ -1,0 +1,97 @@
+{
+  "personal_profile": {
+    "name": "黃亞芬",
+    "gender": "女",
+    "age": 67,
+    "birth": {
+      "year": 1959,
+      "republic_year": 48,
+      "location": "嘉義市"
+    },
+    "location": "嘉義市西區",
+    "summary": "一位溫和、堅韌且具備傳統美德的家庭守護者。專注於家庭管理與跨世代的情感聯繫，以「家庭和睦」為核心人生使命，擅長園藝與傳統料理，在鄰里間以熱心與和善著稱。"
+  },
+  "life_milestones": [
+    {
+      "period": "1959 - 1970s",
+      "event": "在嘉義市成長與受教",
+      "description": "於嘉義在地學校完成學業，深受 1960-70 年代傳統倫理教育影響，奠定勤儉持家的核心價值觀。"
+    },
+    {
+      "period": "1980s",
+      "event": "步入婚姻，建立家庭",
+      "description": "與丈夫共組家庭，開始擔任家庭管理者的角色，全力支持家庭與丈夫事業。"
+    },
+    {
+      "period": "1990s - 2010s",
+      "event": "育兒與家庭經濟支持",
+      "description": "專注於兒子的教育與成長。在此期間曾彈性協助丈夫事業，成功將兒子培育至外商企業任職，並見證其在台北安家立業。"
+    },
+    {
+      "period": "2020",
+      "event": "人生重大轉折：喪偶",
+      "description": "丈夫因病過世。雖面臨巨大悲痛，但以堅韌的態度調適生活，將情感重心轉向陪伴孫女與社區互動。"
+    },
+    {
+      "period": "2020 - 至今",
+      "event": "樂齡新生活",
+      "description": "專注於養生、園藝與社區社交。定期往返嘉義與台北，享受與兒孫團聚的時光。"
+    }
+  ],
+  "core_competencies": [
+    {
+      "skill": "家庭管理與決策",
+      "description": "具備數十年的家庭營運經驗，擅長財務規劃、日常運籌與資源分配。"
+    },
+    {
+      "skill": "傳統台灣料理",
+      "description": "精通嘉義在地風味與傳統台式家常菜，注重食材原味與營養均衡。"
+    },
+    {
+      "skill": "跨世代溝通",
+      "description": "能與年輕世代（子輩）與幼兒（孫輩）保持良好且溫暖的溝通關係。"
+    },
+    {
+      "skill": "園藝與空間美化",
+      "description": "擅長植物栽種與維護，能營造舒適宜人的居住環境。"
+    }
+  ],
+  "languages": [
+    { "language": "台語 (閩南語)", "level": "母語等級 (Native)" },
+    { "language": "國語 (Mandarin)", "level": "精通 (Fluent)" }
+  ],
+  "family_network": {
+    "husband": {
+      "status": "已故 (2020)",
+      "legacy": "深厚情感基礎，家庭核心支持"
+    },
+    "descendants": [
+      {
+        "relation": "長子",
+        "location": "台北",
+        "status": "任職外商企劃部，已購屋",
+        "dynamic": "關係親近，定期聯繫與探視"
+      },
+      {
+        "relation": "長孫女",
+        "status": "成長中",
+        "dynamic": "黃女士的情感寄託與主要陪伴對象"
+      }
+    ]
+  },
+  "lifestyle_and_values": {
+    "daily_habits": "晨起作息、規律運動（散步）、重視環境整潔",
+    "dietary_philosophy": "清淡、健康、在地食材、營養配比",
+    "core_values": [
+      "勤儉持家",
+      "家庭和睦",
+      "責任感",
+      "誠信與禮節"
+    ],
+    "life_philosophy": "「珍惜當下，堅韌前行，以愛守護家庭。」"
+  },
+  "health_and_wellness": {
+    "focus": "預防醫學、規律檢查、適度勞動、心靈平靜",
+    "social_engagement": "活躍於嘉義西區鄰里，參與社區共老與互助活動"
+  }
+}

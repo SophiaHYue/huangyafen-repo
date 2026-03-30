@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>黃亞芬 | 個人網頁簡介</title>
+    <meta name="description" content="黃亞芬個人簡介與人生履歷入口頁，適合倉庫託管與靜態部署。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #1e2b32;
+            --olive: #4f6a57;
+            --sand: #f3efe7;
+            --mist: #e9f0ed;
+            --paper: #ffffff;
+            --line: #d7dfda;
+            --font-title: 'Noto Serif TC', serif;
+            --font-body: 'Noto Sans TC', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--ink);
+            background: radial-gradient(circle at 10% 20%, var(--mist), transparent 40%),
+                        radial-gradient(circle at 90% 80%, var(--sand), transparent 35%),
+                        #f8faf9;
+            min-height: 100vh;
+        }
+
+        .page {
+            max-width: 1080px;
+            margin: 0 auto;
+            padding: 30px 20px 60px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 220px 1fr;
+            gap: 28px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 28px;
+            box-shadow: 0 14px 35px rgba(30, 43, 50, 0.08);
+            animation: riseIn 700ms ease-out;
+        }
+
+        @keyframes riseIn {
+            from {
+                opacity: 0;
+                transform: translateY(18px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .portrait {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            border-radius: 20px;
+            border: 1px solid var(--line);
+            background: linear-gradient(145deg, #dde7e2, #f6f9f7);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .portrait-mark {
+            width: 90px;
+            height: 90px;
+            border-radius: 999px;
+            background: var(--olive);
+            color: #f5faf7;
+            font-family: var(--font-title);
+            font-size: 2rem;
+            display: grid;
+            place-items: center;
+        }
+
+        .portrait small {
+            color: #4a5750;
+            letter-spacing: 1px;
+        }
+
+        .hero-copy h1 {
+            font-family: var(--font-title);
+            font-size: clamp(2rem, 4vw, 3.1rem);
+            letter-spacing: 3px;
+            margin-bottom: 8px;
+        }
+
+        .hero-copy p {
+            line-height: 1.95;
+            color: #4b5751;
+            margin-top: 14px;
+            max-width: 620px;
+        }
+
+        .tagline {
+            font-weight: 500;
+            color: var(--olive);
+            letter-spacing: 2px;
+        }
+
+        .actions {
+            margin-top: 24px;
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            border-radius: 999px;
+            padding: 11px 20px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+        }
+
+        .btn-main {
+            background: var(--olive);
+            color: #fff;
+            box-shadow: 0 8px 20px rgba(79, 106, 87, 0.25);
+        }
+
+        .btn-main:hover {
+            transform: translateY(-2px);
+            background: #405847;
+        }
+
+        .btn-sub {
+            color: var(--ink);
+            border: 1px solid #c7d3cb;
+            background: #f9fbfa;
+        }
+
+        .btn-sub:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(30, 43, 50, 0.08);
+        }
+
+        .section {
+            margin-top: 28px;
+            background: var(--paper);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 30px;
+        }
+
+        .section h2 {
+            font-family: var(--font-title);
+            font-size: 1.7rem;
+            margin-bottom: 22px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 18px;
+            background: linear-gradient(180deg, #fdfefd, #f8fbf9);
+            transition: transform 180ms ease, border-color 180ms ease;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: #b7c7bd;
+        }
+
+        .icon-wrap {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 12px;
+            background: #eaf2ee;
+            color: var(--olive);
+        }
+
+        .icon-wrap svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 10px;
+            color: #27353d;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #58655e;
+            line-height: 1.8;
+        }
+
+        .quote {
+            margin-top: 28px;
+            background: linear-gradient(120deg, #41584a, #2f443a);
+            color: #eef7f1;
+            border-radius: 22px;
+            padding: 34px 24px;
+            text-align: center;
+        }
+
+        .quote p {
+            font-family: var(--font-title);
+            font-size: clamp(1.2rem, 2.8vw, 1.9rem);
+            line-height: 1.8;
+        }
+
+        .footer {
+            margin-top: 28px;
+            text-align: center;
+            color: #63716a;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+            }
+            .portrait {
+                max-width: 220px;
+            }
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <section class="hero">
+            <div class="portrait" aria-label="個人形象區塊">
+                <div class="portrait-mark">芬</div>
+                <small>個人檔案首頁</small>
+            </div>
+            <div class="hero-copy">
+                <h1>黃亞芬</h1>
+                <div class="tagline">溫和 ・ 堅韌 ・ 家庭守護者</div>
+                <p>
+                    生於嘉義，以家庭和睦為人生核心使命。
+                    在平凡日常中，以愛與責任維繫跨世代情感，
+                    並持續在料理、園藝與社區互助中實踐生活美學。
+                </p>
+                <div class="actions">
+                    <a href="index.html" class="btn btn-main">查看完整人生履歷</a>
+                    <a href="profile.json" class="btn btn-sub">檢視資料檔案(JSON)</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2>生活重心與職能</h2>
+            <div class="cards">
+                <article class="card">
+                    <div class="icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3C9.2 5.4 8 8 8 10.2C8 13.4 10.5 16 13.5 16C16.5 16 19 13.4 19 10.2C19 7.5 17.4 5 15 3.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M13.5 16V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M10 21H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>園藝與空間</h3>
+                    <p>透過植物與光線配置，打造安定、舒適且富有生氣的居家氛圍。</p>
+                </article>
+                <article class="card">
+                    <div class="icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 8H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M6 8V12C6 14.8 8.2 17 11 17H13C15.8 17 18 14.8 18 12V8" stroke="currentColor" stroke-width="1.8"/>
+                            <path d="M11 17V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M8 21H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>傳統料理</h3>
+                    <p>以台式家常味連結家人，重視營養平衡、在地食材與代代相傳的飲食記憶。</p>
+                </article>
+                <article class="card">
+                    <div class="icon-wrap" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/>
+                            <circle cx="16.5" cy="7" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                            <path d="M3 20C3 16.7 5.7 14 9 14H10C13.3 14 16 16.7 16 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                            <path d="M14.5 19.5C14.7 17.3 16.2 15.5 18.5 15.5H19C21.2 15.5 22.5 17.3 22.5 19.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>跨世代橋樑</h3>
+                    <p>以理解與傾聽維繫長幼關係，讓家庭在不同人生階段都保持緊密與溫暖。</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="quote" aria-label="人生箴言">
+            <p>「珍惜當下，堅韌前行，以愛守護家庭。」</p>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 黃亞芬 個人簡介網頁</p>
+        </footer>
+    </div>
+</body>
+</html>
